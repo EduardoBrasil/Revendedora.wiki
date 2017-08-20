@@ -34,4 +34,4 @@
 
 ### Plano de Gerência
 
-* [Cronograma](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Cronograma)
+* [Cronograma]()
