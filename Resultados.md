@@ -1,0 +1,39 @@
+### 1. Relato da Sprint
+
+Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia. 
+### 2. Resumo da Sprint
+
+| Histórias |  Status |
+| ------- |  :----: |
+|[__[TS01]__ ]() |:white_check_mark:|
+|[__[TS02]__ ]() |:white_check_mark:|
+|[__[TS03]__ ]()|:white_check_mark:|
+|[__[TS04]__ ]()|:white_check_mark:|
+|[__[TS07]__ ]()|:x:|
+
+### Histórias Não Concluídas
+
+
+### 3. Burndown Chart
+
+
+
+### 4. Velocity
+
+
+
+### 5. Retrospectiva da Sprint
+| Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
+|-----------------------------|---------------------------------|------------------------------------------------------------------|
+|                |            |                               |
+|                |            |                               |
+|                |            |
+|                |            |                               |
+
+### 7. Quadro de Conhecimento
+
+
+
+
+### 8. Decisões e Comentários
+
