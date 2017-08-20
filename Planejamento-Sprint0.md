@@ -1,3 +1,8 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/08/2017|1.0|Criação do documento|Eduardo Brasil|
 
 ## Sumário
 1. [Resumo](#1-Resumo)
