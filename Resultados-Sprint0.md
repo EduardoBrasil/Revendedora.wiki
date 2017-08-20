@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|19/08/2017|1.0|Criação do documento|Eduardo Brasil|
+
 ### 1. Relato da Sprint
 
 Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia. 
