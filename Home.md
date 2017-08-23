@@ -18,7 +18,7 @@
 
 ## Colaboradores
 
-<p align="justify">Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com suceso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</p>
+<p align="justify">Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com sucesso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</p>
 
 #####  Monitor
 | Nome  | E-mail | Git |
