@@ -2,14 +2,15 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Criação do documento|Eduardo Brasil|
-|23/08/2017|1.1| 3.0 Diagrama de Classe|Eduardo Brasil|
-|23/08/2017|1.2| Finalização do documento|Eduardo Brasil|
+|19/08/2017|1.0| Criação do documento |Eduardo Brasil|
+|23/08/2017|1.1| 3.0 Diagrama de Classe |Eduardo Brasil|
+|23/08/2017|1.2| Finalização do documento |Eduardo Brasil|
+|25/08/2017|1.3| Alterando Technical Stories |André Bedran|
 ### 1. Relato da Sprint
 Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia. 
 ### 2. Resumo da Sprint
 
-| Histórias |  Status |
+| Histórias | Descrição |  Status |
 | ------- | ------- |  :----: |
 |[__[TS01]__ ]() | Diagrama de Classes |:white_check_mark:|
 |[__[TS02]__ ]() | Documento de Visão |:white_check_mark:|
