@@ -1,6 +1,6 @@
 * [Início](https://github.com/EduardoBrasil/Revendedora/wiki)
 ***
-## Release 2
+## Release 1
 
 
 * [_Metodologia Aplicada_](https://github.com/EduardoBrasil/Revendedora/wiki/Metodologia-Aplicada)
