@@ -43,5 +43,5 @@ André Bedran|Agile Modeler, Gerente de Configuração, Escritor técnico, Desen
 Augusto Vilarins|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Daniel Telles|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Ygor Galeno|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Guilherme da Luz |Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+Ygor Galeno|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
