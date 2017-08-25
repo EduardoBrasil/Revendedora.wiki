@@ -27,5 +27,7 @@ O objetivo dessa Sprint é selecionar um tema e iniciar a documentação do proj
 * **Product Owner:** Augusto Vilarins
 * **Tracker:**  Daniel Teles
 
+## 4. Quadro de Conhecimento
+![Quadro de Conhecimento](http://imgur.com/Xb9cnVc.jpeg)
 
 
