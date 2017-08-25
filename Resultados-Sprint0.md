@@ -10,12 +10,11 @@ Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servi
 ### 2. Resumo da Sprint
 
 | Histórias |  Status |
-| ------- |  :----: |
-|[__[TS01]__ ]() |:white_check_mark:|
-|[__[TS02]__ ]() |:white_check_mark:|
-|[__[TS03]__ ]()|:white_check_mark:|
-|[__[TS04]__ ]()|:white_check_mark:|
-|[__[TS07]__ ]()|:x:|
+| ------- | ------- |  :----: |
+|[__[TS01]__ ]() | Diagrama de Classes |:white_check_mark:|
+|[__[TS02]__ ]() | Documento de Visão |:white_check_mark:|
+|[__[TS03]__ ]()| Elaboração de Requisitos Iniciais |:white_check_mark:|
+
 
 ### Histórias Não Concluídas
 
