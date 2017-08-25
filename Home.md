@@ -11,6 +11,7 @@
 
 | Nome  | E-mail | Git |
 | ------------- | ------------- | ------------- |
+| André Bedran | [bedran.fleck@gmail.com](mailto:@gmail.com) |[@affbedran](https://github.com/affbedran) |
 | Augusto Vilarins | [@gmail.com](mailto:@gmail.com) |[@git](https://github.com/) |
 | Daniel Telles| [@gmail.com](mailto:@gmail.com)  | [@git](https://github.com/) |
 | Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
@@ -38,9 +39,9 @@
 
 Pessoa|Papel
 ------------ | -------------|
+André Bedran|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Augusto Vilarins|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Daniel Telles|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Ygor Galeno|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Guilherme da Luz |Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-
