@@ -6,7 +6,6 @@
 |23/08/2017|1.1| 3.0 Diagrama de Classe|Eduardo Brasil|
 
 ### 1. Relato da Sprint
-
 Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia. 
 ### 2. Resumo da Sprint
 
@@ -26,7 +25,7 @@ Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servi
 
 
 ### 4. Velocity
-
+Não houve velocity nesta Sprint
 
 
 ### 5. Retrospectiva da Sprint
