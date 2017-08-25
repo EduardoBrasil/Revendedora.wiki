@@ -8,8 +8,6 @@
 1. [Resumo](#1-Resumo)
 2. [Objetivo](#2-Objetivo)
 3. [Papéis](#3-Papéis)
-4. [Histórias de Usuário](#4-Histórias)
-5. [Pareamento](#5-Pareamento)
 
 ***
 ## 1. Resumo
@@ -27,16 +25,6 @@ O objetivo dessa Sprint é selecionar um tema e iniciar a documentação do proj
 * **Scrum Master:** Eduardo Brasil
 * **Product Owner:** Augusto Vilarins
 * **Tracker:**  Daniel Teles
-
-## 4. Sprint Backlog
-
-#### **Histórias Técnicas**
-
-* [__[TS01]__ ]()
-* [__[TS02]__ ]()
-* [__[TS03]__ ]()
-* [__[TS04]__ ]()
-* [__[TS07]__ ]()
 
 
 
