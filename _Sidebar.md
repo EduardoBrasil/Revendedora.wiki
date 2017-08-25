@@ -11,7 +11,7 @@
 
 * [Planejamento](https://github.com/EduardoBrasil/Revendedora/wiki/Planejamento-Sprint0)
 * [Resultados](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint0)
-* [Documento de Visão] (https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Visão)
+* [Documento de Visão](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Visão)
 
 * **_Sprint_ 1**
 
