@@ -20,8 +20,8 @@ Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servi
 ### Histórias Não Concluídas
 
 
-### 3. Burndown Chart
-
+### 3. Diagrama de Classe
+![](http://i.imgur.com/d0oW9u3.png?)
 
 
 ### 4. Velocity
