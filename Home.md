@@ -15,8 +15,8 @@
 | Augusto Vilarins | [@gmail.com](mailto:@gmail.com) |[@git](https://github.com/) |
 | Daniel Telles| [@gmail.com](mailto:@gmail.com)  | [@git](https://github.com/) |
 | Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
-| Ygor Galeno | [@gmail.com](mailto:@gmail.com) | [@git](https://github.com/)|
 | Guilherme da Luz | [guilherme.daluz@outlook.com](mailto:guilherme.daluz@outlook.com) | [@daluzguilherme](https://github.com/daluzguilherme)
+| Ygor Galeno | [@gmail.com](mailto:@gmail.com) | [@git](https://github.com/)|
 
 ## Colaboradores
 
