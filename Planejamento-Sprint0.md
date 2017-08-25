@@ -13,24 +13,20 @@
 
 ***
 ## 1. Resumo
+A Sprint 0 consiste na formação do time, assim como escolha acerca do tema assim como sua viabilidade, logo após a escolha do tema será realizado uma modelagem inicial por parte da equipe.
 
 * **Data do Início da Sprint:** 21/08/2017
 * **Data do Fim da Sprint:** 28/08/2017
-* **Pontuação da Sprint**
-   * Pontos de dívida técnica: 0 pontos
-   * Pontos adicionados: 0 pontos
-   * Pontos planejados: 0 pontos
-   * Pontuação total: 0 pontos
 
 ## 2. Objetivo
 
-O objetivo dessa Sprint é melhorar a documentação do projeto.
+O objetivo dessa Sprint é selecionar um tema e iniciar a documentação do projeto.
 
 ## 3. Papéis
 
-* **Scrum Master:** -----
-* **Product Owner:** -----
-* **Tracker:**  ------
+* **Scrum Master:** Eduardo Brasil
+* **Product Owner:** Augusto Vilarins
+* **Tracker:**  Daniel Teles
 
 ## 4. Sprint Backlog
 
@@ -42,8 +38,5 @@ O objetivo dessa Sprint é melhorar a documentação do projeto.
 * [__[TS04]__ ]()
 * [__[TS07]__ ]()
 
-Critérios de Aceitação: ---------
 
-
-## 5. Pareamento
 
