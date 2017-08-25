@@ -13,7 +13,7 @@ Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servi
 | Histórias | Descrição |  Status |
 | ------- | ------- |  :----: |
 |[__[TS01]__ ]() | Diagrama de Classes |:white_check_mark:|
-|[__[TS02]__ ]() | Documento de Visão |:white_check_mark:|
+|[__[TS02]__ ](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Visão) | Documento de Visão |:white_check_mark:|
 |[__[TS03]__ ]()| Elaboração de Requisitos Iniciais |:white_check_mark:|
 
 
