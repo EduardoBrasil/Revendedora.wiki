@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Criação do documento|Eduardo Brasil|
-|24/08/2017|1.0|finalização do documento|Eduardo Brasil|
+|01/08/2017|1.0|Criação do documento|Eduardo Brasil|
+|03/08/2017|1.1|finalização do documento|Eduardo Brasil|
 
 ## Sumário
 1. [Resumo](#1-Resumo)
