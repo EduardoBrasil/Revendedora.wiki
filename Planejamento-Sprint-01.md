@@ -31,7 +31,7 @@ O objetivo dessa Sprint é melhorar as documentações existentes como: document
 
 * **Scrum Master:** Daniel Teles
 * **Product Owner:** Eduardo Brasil
-* **Tracker:** André Bedram
+* **Tracker:** Eduardo Brasil
 
 _Observação_: Nessa Sprint 1, em especial, optou-se por manter todos os papéis referentes a essa sprint a uma pessoa. Foi tomada essa decisão para que fosse realizada a criação da do Product Backlog.
 
