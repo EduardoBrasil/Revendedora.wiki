@@ -15,7 +15,7 @@
 
 * **_Sprint_ 1**
 
-* [Planejamento]()
+* [Planejamento](https://github.com/EduardoBrasil/Revendedora/wiki/Planejamento-Sprint-01)
 * [Resultados]()
 
 * **_Sprint_ 2**
