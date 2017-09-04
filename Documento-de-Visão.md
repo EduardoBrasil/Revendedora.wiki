@@ -1,147 +1,98 @@
-# Documento de Visão
+# **Visão**
 
-**Versão atual: 0.0**
+##  ***#Revendedora***
 
-### Histórico de Revisão
+### **Versão 1.0**
 
->  25 de Agosto de 2017 | 0.0 | Template, Introdução | **Augusto**
->
->  25 de Agosto de 2017 | 0.1 | Informação inicial | **André**
-
-# Índice
-
-1. [Introdução](#introdução)
-2. [Descrição do Problema](#descrição-do-problema)
-3. [Sentença de Posição do Produto](#sentença-de-posição-do-produto)
-4. [Resumo dos Envolvidos](#resumo-dos-envolvidos)
-5. [Resumo dos Usuários](#resumo-dos-usuários)
-6. [Ambiente do Usuário](#ambiente-do-usuário)
-7. [Alternativas e Concorrência](#alternativas-e-concorrência)
-8. [Perspectiva do Produto](#perspectiva-do-produto)
-9. [Suposições e Dependências](#suposições-e-dependências)
-10. [Principais Requisitos](#principais-requisitos)
-11. [Recursos do Produto](#recursos-do-produto)
-12. [Referências Bibliográficas](#referências-bibliográficas)
-
-# Introdução
-
-[Clique aqui para voltar ao índice](#Índice)
-
-A finalidade deste documento é coletar, analisar e definir as características e necessidades de alto nível do Sistema de Revenda de cosméticos e perfumaria desenvolvido na disciplina de Desenho de Software. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
-
-O Revendedora é um sistema que se concentra na capacidade do usuário final de controlar suas vendas de um ponto de vista financeiro e organizacional.
-
-O usuário, como vendedor cadastrado no sistema, pode controlar o estoque de seus produtos, e ter o controle do seu fluxo de caixa, podendo gerar relatórios sobre o balanço financeiro e renda média.
-
-# Posicionamento
-
-## Descrição do Problema
-
-[Clique aqui para voltar ao índice](#Índice)
-
-|**O problema de** | Falta de controle financeiro como vendedor. |
-| :---: | :---: |
-| **Afeta** | principalmente o vendedor e os clientes que dependem deste. |
-| **Cujo impacto é** | Dificuldade de manter uma certa constância de vendas que seja fiannceiramente saudável. |
-| **Uma boa solução seria** | Construir um software que ajude o vendedor a ter controle sobre sua vida financeira. |
-
-## Sentença de Posição do Produto
-
-[Clique aqui para voltar ao índice](#Índice)
-
-| **Para** | Revendedores de cosméticos |
-| :---: | :---: |
-| **Que** | Quiserem gerenciar informações e atividades do contexto financeiro do seu negócio com facilidade e eficácia, |
-| **O Sistema Revendedora** | É um software |
-| **Que** | Gerencia estoque e balanço de caixa com alvo direcionado. |
-| **Ao contrário de** | outros softwares que são de uso geral, |
-| **Nosso produto** | Tem em mente o revendedor como um pequeno empresário, e leva em conta suas necessidades e dificuldades como revendedor de cosméticos. |
-
-# Descrições dos Envolvidos e dos Usuários
-
-## Resumo dos Envolvidos
-
-[Clique aqui para voltar ao índice](#Índice)
-
-|**Nome** | **Descrição** | **Responsabilidades** |
-| :-----: | :-----------: | :-------------------: |
-| André Bedran | Desenvolvedor | Programar e documentar características do sistema. |
-| Augusto Moreno | Desenvolvedor, Analista de Métricas | Programar e documentar características do sistema. Controlar métricas relevantes ao projeto. |
-| Daniel Telles | Desenvolvedor | Programar e documentar características do sistema. |
-| Eduardo Brasil | Desenvolvedor, Analista de Requisitos | Programar e documentar características do sistema. Validar e levantar requisitos. |
-| Guilherme | Desenvolvedor | Programar e documentar características do sistema. |
-| Ygor | Desenvolvedor | Programar e documentar características do sistema. |
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+04/09/2017|1.0|preenchimento dos itens 1..6|Eduardo Brasil
 
 
-## Resumo dos Usuários
+#### 1. Introdução
+Este documento tem como intenção, analisar e definir os recursos necessários para realizar com sucesso o desenvolvimento do software **#Revendedora**. Para isso, será necessária a elaboração de alguns artefatos, historias de usuário, diagrama de classe planejamentos das sprints que serão apresentados ao longo deste documento e  que são necessários para satisfazer de forma completa os usuários na utilização deste software.
 
-[Clique aqui para voltar ao índice](#Índice)
+##### 1.1 Finalidade
+Este documento contém os fatores mais relevantes que levarão à construção da do software **#Revendedora**. Esse projeto será desenvolvido pelos estudantes da Universidade de Brasília, campus Gama/DF (FGA). Serão apresentadas aqui todas as principais características, finalidades e motivações para o desenvolvimento dessa aplicação, também irá descrever características gerais do sistema, os envolvidos no seu desenvolvimento assim como o publico alvo.
 
-|**Nome** | **Responsabilidades** | **Envolvido** |
-| :-----: | :-------------------: | :-----------: |
+##### 1.2 Escopo
+O **#Revendedora** permite que as revendedoras de produtos cosméticos a gerenciar o seu negócio de modo que passe a ter um maior controle sobre o seu negócio.
+Várias empresas de cosméticos vendem seus produtos não somente através de e commerce e pontos de lojas comerciais mas também através de revendedoras que gerenciam seu próprio negócio através da revenda destes produtos cosméticos.
+Este software irá auxiliar no gerenciamento desse pequeno negócio, onde será possível escolher com qual empresa que a revendedora trabalha, assim como o cadastro de clientes e produtos, além de gerenciar a parte financeira da revendedora 
+##### 1.3 Visão Geral
+Utilizaremos este documento como uma maneira de organizar as informações necessárias para futuras atividades do projeto em desenvolvimento. Informações a cerca do contexto do projeto, funcionalidades, e características serão organizados neste documento de forma que facilite processo de desenvolvimento do projeto.
 
+#### 2. Posicionamento
 
-## Ambiente do Usuário
+##### 2.1 Descrição do Problema
+Surgido por uma necessidade de manter um controle a respeito de finanças, estoque e cliente, e evitar  
 
-[Clique aqui para voltar ao índice](#Índice)
+O problema de|falta de controle no gerenciamento do negócio
+-------------|-------------------------------------
+Afeta|Revendedoras.
+Cujo impacto é|erros na parte contábil e produtos não catalogados no estoque|
+Uma solução seria|Uma plataforma que auxilie no gerenciamento tanto da parte contábil como no estoque existente.
 
+##### 2.2 Sentença de Posição do Sistema
 
+Para|Revendedoras
+-----|------------------------------
+Que|Necessitam acompanhar e monitorar suas vendas.
+O| **#Revendedora** auxilia as pessoas que trabalham com cosméticos
+Que|Desejam maior controle sobre seu negócio
+O **#Revendedora**|É um _software_ que possibilita o usuário gerenciar seu negócio 
+Que|Auxilia em uma gestão mais eficaz 
+Diferente de|Do método atual onde todas as informações são armazenadas de forma manual.
+Nosso sistema|Será uma auxilio para controlar a gestão deste negócio.
 
-## Alternativas e Concorrência
+#### 3. Descrições dos Envolvidos e Usuários
 
-[Clique aqui para voltar ao índice](#Índice)
+##### 3.1 Resumo dos Envolvidos
 
-### Principal Concorrente: NOME
+Nome|Descrição|Responsabilidades|Interesse|Decisão
+----|---------|-----------------|---------|-------------------------------
+**Revendedora**|Pessoa que cadastra clientes e produtos|Cadastrar clientes e produtos na plataforma |Alto|Médio
+**Desenvolvedores e Gerentes**|Profissionais da área que implementarão e integrarão o projeto descrito| desenvolver o sistema e escrever documentos posteriores|Alto|Alto
 
-DESCRIÇAO BASICA.
+##### 3.2 Resumo dos Usuários
 
-| Funcionalidades | **NOME** | **Revendedora** |
-| :-------------: | :--------: | :------: |
-| Funcionalidade | X | X |
+Nome|Descrição
+----|--------------------------------------------------------------------------------
+Revendedora|Cadastra funcionários e gerencia o estoque
+Administradores do Sistema|Responsáveis por manter as informações no sistema
 
-# Visão Geral do Produto
+##### 3.3 Principais Necessidades dos Usuários ou dos Envolvidos
 
-## Perspectiva do Produto
-
-[Clique aqui para voltar ao índice](#Índice)
-
-
-
-## Suposições e Dependências
-
-[Clique aqui para voltar ao índice](#Índice)
-
-Requisitos mínimos do sistema:
-
-* Máquina com sistema operacional Linux (DEV);
-* Servidor baseado em nuvem com suporte a REST/SOAP API (PROD);
-* Conexão a internet de banda-larga (DEV/TEST/PROD);
-
-# Principais Requisitos
-
-[Clique aqui para voltar ao índice](#Índice)
-
-Aqui são abordadas brevemente descrições acerca dos recursos do software:
-
-| **Identificador** | **Requisito** | **Depende de** | **Prioridade** |
-| :---------------: | :-----------: | :------------: | :------------: |
-| RF01 | O sistema deve permitir que a criação de um usuário | - | Alta |
-| RF02 | O sistema deverá permitir que o usuário altere seus dados cadastrais | RF01 | Alta |
-| RF03 | O sistema deverá permitir que o usuário delete sua conta | RF01 | Alta |
-| RF04 | O sistema deverá permitir que o usuário visualize seus próprios dados | RF01 | Alta |
-| RF05 | O sistema deverá permitir que o usuário faça login | RF01 | Alta |
-
-
-# Recursos do Produto
-
-[Clique aqui para voltar ao índice](#Índice)
-
-* Controle de fluxo de caixa;
-* MAIS;
+Necessidade|Prioridade|Preocupações|Solução Atual|Solução Proposta
+-----------|----------|------------|-------------|-----------------------------------------------
 
 
-## Referências Bibliográficas
+* **Alta:** Alta necessidade no sistema deve ser implementado primeiramente.
+* **Média:** Necessário ao sistema, porém pode ser implementado posteriormente. 
+* **Baixa:** A falta da  implementação não gera gera percas ao sistema, podendo ser implementado por ultimo.
 
-[Clique aqui para voltar ao índice](#Índice)
+#### 4. Ambiente do Usuário
+O sistema será implementado e testado em um servidor web, onde poderá ser acessado de qualquer navegador com acesso a internet.
 
-> ADICIONAR CASO NECESSÁRIO.
+#### 5. Visão Geral do Sistema
+
+##### 5.1 Perspectiva do Sistema
+O sistema tem como objetivo organizar a parte financeira e o gerenciamento de estoque permitindo assim um melhor controle.
+
+##### 5.2 Suposições e Dependências
+Para a utilização do sistema é suposto que a casa possua conexão com internet.
+
+##### 5.3 Licenciamento e Instalação
+Todas as tecnologias utilizadas durante o desenvolvimento e utilização do sistema são **“open-source License”**
+
+#### 6. Requisitos Funcionais do Sistema
+Esta seção tem a função de informar de forma resumida todas as características e funcionalidades do sistema **#Revendedora**.
+
+##### 6.1 Tabela de Requisitos
+
+Requisito|Descrição|Prioridade|Dependência
+---------|---------|----------|---------------------------------------------
+
+#### 7. Requisitos Não Funcionais do Sistema
+Vide especificadões suplementares.
