@@ -20,7 +20,7 @@
 * **Pontuação da Sprint**
    * Pontos de dívida técnica: 0 pontos
    * Pontos adicionados: 0 pontos
-   * Pontos planejados: 0 pontos
+   * Pontos planejados: 4 pontos
    * Pontuação total: 0 pontos
 
 ## 2. Objetivo
@@ -40,6 +40,9 @@ _Observação_: Nessa Sprint 1, em especial, optou-se por manter todos os papéi
 #### **Histórias de Usuário**
 
 * [__[US01]__ Cadastrar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/3)
+* [__[US02]__ Visualizar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
+* [__[US03]__ Editar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
+* [__[US03]__ Excluir Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
 
 
 #### **Histórias Técnicas**
