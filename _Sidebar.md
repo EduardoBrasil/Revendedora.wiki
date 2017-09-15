@@ -37,5 +37,7 @@
 
 * [Cronograma]()
 * [Documento de Visão](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Visão)
+* [5W2H](https://github.com/EduardoBrasil/Revendedora/wiki/5W2H)
 * [Processo da venda de produtos] (https://github.com/EduardoBrasil/Revendedora/wiki/Processo)
 * [Documento de Arquitetura](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-arquitetura)
+
