@@ -36,8 +36,9 @@
 ### Plano de Gerência
 
 * [Cronograma]()
+* [Termo de Abertura de Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/termo-de-abertura)
 * [Documento de Visão](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Visão)
 * [5W2H](https://github.com/EduardoBrasil/Revendedora/wiki/5W2H)
-* [Processo da venda de produtos] (https://github.com/EduardoBrasil/Revendedora/wiki/Processo)
+* [Processo da venda de produtos](https://github.com/EduardoBrasil/Revendedora/wiki/Processo)
 * [Documento de Arquitetura](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-arquitetura)
 
