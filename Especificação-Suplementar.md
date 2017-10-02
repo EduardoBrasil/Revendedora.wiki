@@ -1,4 +1,13 @@
-|01/10/2017|1.0|Criação Documento|Eduardo Brasil|
+
+##  ***#Revendedora***
+
+### **Versão 1.0**
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+01/10/2017|1.0|inicio e conclusão do documento|Eduardo Brasil
+
 
 # 1.Introdução
 
