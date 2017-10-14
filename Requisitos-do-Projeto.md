@@ -1,13 +1,28 @@
-# 4. Rastreabilidade
+## Histórico de Revisões
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|13/10/2017|1.0|Criação do documento|Eduardo Brasil|
+***
+
+# 1. Rastreabilidade
 
 Os requisitos foram divididos entre épicos e features.
 
-Épicos
+## Épicos
 
 * EP1 - Gerenciar usuário
 * EP2 - Administrar produto
 * EP3 - Escolher empresa
 * EP4 - Selecionar produto
+
+
+### EP1 - Gerenciar usuário
+
+|id|Ação|Descrição|Escopo|Critério de sucesso|
+|:----:|:------:|:---------:|:---------:|:---------:|
+|EP1|Gerenciar usuário|Para utilizador do sistema que deseja se cadastrar, visualizar editar e excluir suas informações |Criar,remover,atualizar e visualização dos dados na tela| Cadastro de todos os usuários com sucesso|
+
+
 
 Features
 
