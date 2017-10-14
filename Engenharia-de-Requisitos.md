@@ -38,7 +38,6 @@ A observação consiste em entrar no mundo dos _stakeholders_ e ver como é o pr
 
 * **Prototipagem**: Será implementada de forma rápida um subconjunto de funcionalidades para que o cliente possa validar de formar mais visual as características de interface do produto e assim diminuir riscos na construção do sistema. O usuário também poderá validar algum requisitos de desempenho da ferramenta e também será possível analisar a usabilidade do sistema (quantos erros o usuário comete no meio do caminho até cumprir seu objetivo). A escolha da prototipagem se deu para conseguir resolver alto grau de incerteza  e um feedback rápido do cliente, para que o time possa de adaptar rapidamente às mudanças.
 
-*  **Storyboards:** Esta técnica será aplicada para entender o processo genérico da ferramenta e as atividades sequenciais, será mais utilizada quando houver dúvidas a respeito do processo e do fluxo de dados.
 
 # 2. Modelagem
 A modelagem de requisitos serve para transformar o contexto real em uma representação simples e visual. Um grande problema de não realizar a modelagem é o não entendimento das necessidades e o consequente atraso na hora da codificação e adiamento das entregas. Ao se modelar um software é identificado o que o sistema irá fazer e qual o seu fluxo de dados. Como o método de desenvolvimento será Orientado a Objetos (OO), decidiu-se utilizar a linguagem gráfica da UML. Abaixo serão definidos quais modelagens serão utilizadas para facilitar a visão da estrutura do sistema a ser elaborado.  
@@ -59,6 +58,38 @@ O grupo decidiu modelar os artefatos citados acima para auxilar na visão da arq
 
 O PO do produto deve se reunir com o grupo sempre que forem levantados novos requisitos para verificarem se existe conformidade ou não conformidade dos requisitos e qual será a posição e as dependências do novo requisito gerado no contexto geral da ferramenta que está em desenvolvimento corrente.  
 
-# 4. Gerência
+# 4. Rastreabilidade
 
-A definir...
+Os requisitos foram divididos entre épicos e features.
+
+Épicos
+
+* EP1 - Gerenciar usuário
+* EP2 - Administrar produto
+* EP3 - Escolher empresa
+* EP4 - Selecionar produto
+
+Features
+
+
+* EP01 F01 - Manter usuário
+* EP01 F02 - Manter administrador
+* EP01 F03 - Autenticação do usuário
+
+
+* EP02 F01 - Manter produto
+* E02 F02  - Manter categoria
+
+
+* EP03 F01 - Manter empresa
+* EP03 F02 - Manter catalogo
+
+
+* EP04 F01 - Manter produto
+* EP04 F02 - Carrinho de compras
+* EP04 F03 - Manter registros de produtos
+
+**A partir destes requisitos foi montado um quadro de rastreabilidade dos requisitos**
+
+
+![Tabela de rastreabilidade](https://i.imgur.com/Y558YgF.png)
