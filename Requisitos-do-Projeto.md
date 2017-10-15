@@ -10,7 +10,7 @@
 
 2. [Épicos](#2-Épicos)
 
-3. [Requisitos](#3-Features)
+3. [Features](#3-features)
 
 4. [Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)
 
@@ -83,7 +83,7 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 |EP04 - Administrar Carrinho|F01|Carrinho de compras| adição, exclusão e visualização de produtos no carrinho de compras do cliente.|
 |EP04 - Administrar Carrinho|F02|Manter registros de produtos|mantem informações sobre as vendas dos produtos assim como visualiza diversos relatórios|
 
-## 4.Matriz de rastreabilidade 
+## 4. Matriz de rastreabilidade 
 
 Segundo o Guia PMBOK®, a matriz de rastreabilidade dos requisitos associa os requisitos às suas origens e os rastreia durante todo o ciclo de vida do projeto.
 
