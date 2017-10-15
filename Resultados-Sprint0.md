@@ -12,9 +12,11 @@ Na Sprint 0 que era de caráter mais técnico, foi realizada a criação dos doc
 
 * [Documento de visão](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Vis%C3%A3o)
 
-* [Requisitos do Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
+* [Requisitos do projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
 
-  bem como a modelagem inicial do mesmo.
+* [Diagrama de classe](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint0#3-diagrama-de-classe) 
+
+* [Modelagem negócio](https://github.com/EduardoBrasil/Revendedora/wiki/Processo#proceso-de-venda-de-produtos)
 
 ### 2. Resumo da Sprint
 
