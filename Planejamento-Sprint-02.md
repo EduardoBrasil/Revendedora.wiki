@@ -16,8 +16,8 @@
 A Sprint 2 tem como principal função a evolução dos documentos existentes e a criação de novos documentos.
 
 
-* **Data do Início da Sprint:** 21/08/2017
-* **Data do Fim da Sprint:** 28/08/2017
+* **Data do Início da Sprint:** 08/09/2017
+* **Data do Fim da Sprint:** 22/09/2017
 
 ## 2. Objetivo
 
