@@ -34,10 +34,9 @@ Nesta sprint foi evoluído o diagrama de classe, já visando uma modelagem volta
 
 ### 4. Artefatos criados  
 
-* [Requisitos do Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto
+* [Requisitos do Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
 
 * [Especificação Suplementar](https://github.com/EduardoBrasil/Revendedora/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
-
 
 
 ### 5. Retrospectiva da Sprint
