@@ -41,6 +41,17 @@ O objetivo desta Sprint é a evolução da modelagem existente juntamente com o 
 |EP01 Gerenciar usuário|F02|Manter Administrador|Criação, edição, exclusão e visualização de dados de usuario do sistema.|
 |EP01 Gerenciar usuário|F03|Autenticação do usuário|login, logoff.|
 
+## 4. Sprint Backlog
+
+
+
+#### **Histórias de Usuário**
+
+* [__[US01]__ Cadastrar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/3)
+* [__[US02]__ Visualizar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
+* [__[US03]__ Editar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
+* [__[US03]__ Excluir Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
+
 
 ## 3. Papéis
 
