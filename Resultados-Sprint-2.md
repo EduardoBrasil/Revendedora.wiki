@@ -42,11 +42,12 @@ Nesta sprint foi evoluído o diagrama de classe, já visando uma modelagem volta
 ### 5. Retrospectiva da Sprint
 | Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
 |-----------------------------|---------------------------------|------------------------------------------------------------------|
-|   Entendendo melhor grasp        |       abandono dos membros     |    Replanejar Processo de desenvolvimento                          |
-|      Codar \o/       |    dificuldade em encontrar padrões em Ruby on Rails        |       buscar melhor bibliografia                        
-
+|   Entendendo melhor grasp        |       Abandono dos membros     |    Replanejar Processo de desenvolvimento                          |
+|      Codar \o/       |    Dificuldade em encontrar padrões em Ruby on Rails        |       Buscar melhor bibliografia                        
 
 
 ### 7. Decisões e Comentários
 
-Nesta Sprint houve a definição de um tema, sendo esse o sistema para gerenciamento de produtos e clientes por parte de pessoas que realizam a revenda de empresas de cosméticos, também foi definido que será utilizado no projeto o framework Ruby on Rails para o desenvolvimento da aplicação foi realizado um esboço inicial do diagrama de classe.
+Como não houve interesse dos demais membros em participar do projeto a metodologia de trabalho será replanejada, sendo utilizado de agora em diante uma adaptação do Scrum, pois não há membros suficientes para que possa se utilizar o Scrum como o Framework exige, havendo assim a necessidade de um membro se encarregar de diversos papéis, com a variação no papél de P.O, que será desempenhado pela professora Milenne Serrano.
+Bem como a adaptação do Escopo para que o mesmo se torne viável de ser cumprido.
+
