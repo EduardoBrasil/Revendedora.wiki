@@ -29,12 +29,12 @@
 * **_Sprint_ 2**
 
 * [Planejamento](https://github.com/EduardoBrasil/Revendedora/wiki/Planejamento-Sprint-02)
-* [Resultados](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint-02)
+* [Resultados](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint-2)
 
 * **_Sprint_ 3**
 
 * [Planejamento](https://github.com/EduardoBrasil/Revendedora/wiki/Planejamento-Sprint-03)
-* [Resultados](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint-03)
+* [Resultados](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint-3)
 
 * **_Sprint_ 4**
 
