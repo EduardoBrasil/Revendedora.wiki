@@ -3,10 +3,18 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |19/08/2017|1.0| Criação do documento |Eduardo Brasil|
-|23/08/2017|1.1| 3.0 Diagrama de Classe |Eduardo Brasil|
+|23/08/2017|1.1| elaboração diagrama de Classe |Eduardo Brasil|
+|23/08/2017|1.2| Modelagem inicial do negócio |Guilherme da Luz|
+|15/10/2017|1.3| Preenchendo resultados da sprint|Eduardo Brasil|
 
 ### 1. Relato da Sprint
-Na Sprint 0 que era de caráter mais técnico foi realizada a criação dos documentos iniciais do projeto bem como a modelagem inicial do mesmo.
+Na Sprint 0 que era de caráter mais técnico, foi realizada a criação dos documentos iniciais do projeto como: 
+
+* [Documento de visão](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Vis%C3%A3o)
+
+* [Requisitos do Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
+
+  bem como a modelagem inicial do mesmo.
 
 ### 2. Resumo da Sprint
 
@@ -17,7 +25,7 @@ Na Sprint 0 que era de caráter mais técnico foi realizada a criação dos docu
 
 
 
-#### Modelagem inicial Négocio.
+#### Modelagem inicial do Négocio.
 
 ![Processo de Vendas](http://i.imgur.com/YNNJeTh.png)
 
@@ -25,8 +33,11 @@ Na Sprint 0 que era de caráter mais técnico foi realizada a criação dos docu
 
 
 ### 3. Diagrama de Classe
-![](http://i.imgur.com/d0oW9u3.png?)
 
+A principio foi realizado um esboço inicial do diagrama de classe
+
+logo após ter sido realizado o esboço inicial do diagrama de classe o mesmo foi evoluído, gerando assim um novo esboço do projeto. 
+![Imgur](https://i.imgur.com/Ksbhsin.png)
 
 ### 4. Velocity
 Não houve velocity nesta Sprint
