@@ -42,8 +42,8 @@ Nesta sprint foi evoluído o diagrama de classe, já visando uma modelagem volta
 ### 5. Retrospectiva da Sprint
 | Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
 |-----------------------------|---------------------------------|------------------------------------------------------------------|
-|   Wiki organizada        |       Falta de interesse dos membros     |    Maior interesse                           |
-|      Deninição do tema          |    Falha de comunicação        |       Melhor comunicação                        
+|   Entendendo melhor grasp        |       abandono dos membros     |    Replanejar Processo de desenvolvimento                          |
+|      Codar \o/       |    dificuldade em encontrar padrões em Ruby on Rails        |       buscar melhor bibliografia                        
 
 
 
