@@ -40,7 +40,15 @@ Não houve velocity nesta Sprint
 | Problema | Padrão | Solução Proposta |
 |:----:|:------:|:---------:|
 |Criação de várias Empresas de revenda|Factory Method|Utilização do Factory Method para a criação das empresas concretas|
-|adição de catalogo com diversas categorias| Composite | Montagem de um CompositeCatalog para iterar sobre essas lista de categorias de produtos
+|adição de catalogo com diversas categorias| Composite | Montagem de um CompositeCatalog para iterar sobre essas lista de categorias de produtos.
+
+### FactoryMethod
+![FactoryMethod](https://i.imgur.com/UiiqZTk.png)
+
+### Composite
+![Imgur](https://i.imgur.com/YqMxFoG.png)
+
+
 
 
 ### 7. Decisões e Comentários
