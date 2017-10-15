@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0|Criação do documento|Eduardo Brasil|
-|24/08/2017|1.0|finalização do documento|Eduardo Brasil|
+|15/09/2017|1.0|Criação do documento|Eduardo Brasil|
+|15/09/2017|1.0|Registro das informações no documento|Eduardo Brasil|
 
 ## Sumário
 1. [Resumo](#1-Resumo)
@@ -12,21 +12,38 @@
 
 ***
 ## 1. Resumo
-A Sprint 0 consiste na formação do time, assim como escolha acerca do tema assim como sua viabilidade, logo após a escolha do tema será realizado uma modelagem inicial por parte da equipe.
+
+A Sprint 2 tem como principal função a evolução dos documentos existentes e a criação de novos documentos.
+
 
 * **Data do Início da Sprint:** 21/08/2017
 * **Data do Fim da Sprint:** 28/08/2017
 
 ## 2. Objetivo
 
-O objetivo dessa Sprint é selecionar um tema e iniciar a documentação do projeto.
+O objetivo desta Sprint é a evolução da modelagem existente juntamente com o inicio da fase de codificação do projeto e criação dos documentos:
+
+* _Requisitos do projeto_
+
+* _Especificação Suplementar_
+
+**Features a serem implementadas nesta sprint**
+
+##### F01 - Manter usuário
+
+##### F02 - Manter administrador
+
+##### F03 - Autenticação do usuário
+
+| Épico Associado | Id | Feature | Utilização |
+|:----:|:------:|:---------:|:-----:|
+|EP01 Gerenciar usuário|F01|Manter Usuário|Criação, edição, exclusão e visualização de dados do usuario.|
+|EP01 Gerenciar usuário|F02|Manter Administrador|Criação, edição, exclusão e visualização de dados de usuario do sistema.|
+|EP01 Gerenciar usuário|F03|Autenticação do usuário|login, logoff.|
+
 
 ## 3. Papéis
 
 * **Scrum Master:** Eduardo Brasil
 * **Product Owner:** Augusto Vilarins
-
-## 4. Quadro de Conhecimento
-![Quadro de Conhecimento](http://imgur.com/Xb9cnVc.jpeg)
-
-
+* **Tracker:** Guilherme da luz
