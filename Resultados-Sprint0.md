@@ -36,9 +36,16 @@ Na Sprint 0 que era de caráter mais técnico, foi realizada a criação dos doc
 
 ### 3. Diagrama de Classe
 
-A principio foi realizado um esboço inicial do diagrama de classe
+A principio foi realizado um esboço inicial do diagrama de classe.
 
-logo após ter sido realizado o esboço inicial do diagrama de classe o mesmo foi evoluído, gerando assim um novo esboço do projeto. 
+**v1.0**
+
+![Imgur](https://i.imgur.com/va52isa.png)
+
+_Logo após ter sido realizado o esboço inicial do diagrama de classe o mesmo foi evoluído, gerando assim um novo esboço do projeto._
+
+**v1.1**
+
 ![Imgur](https://i.imgur.com/Ksbhsin.png)
 
 ### 4. Velocity
