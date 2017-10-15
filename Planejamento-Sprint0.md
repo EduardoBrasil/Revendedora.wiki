@@ -23,6 +23,14 @@
 
 O objetivo dessa Sprint é definir um tema a ser trabalhado bem como a criação dos documentos iniciais como: documento de visão e modelagem básica do negocio.
 
+* Documento de visão
+
+* Requisitos do projeto
+
+* Diagrama de classe
+
+* Modelagem negócio
+
 ## 3. Papéis
 
 * **Scrum Master:** Daniel Teles
