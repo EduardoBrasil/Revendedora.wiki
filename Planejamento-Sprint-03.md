@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|01/08/2017|1.0|Criação do documento|Eduardo Brasil|
-|03/08/2017|1.1|finalização do documento|Eduardo Brasil|
+|15/10/2017|1.0|Criação do documento|Eduardo Brasil|
+|15/10/2017|1.1|Registro das informações no documento|Eduardo Brasil|
 
 ## Sumário
 1. [Resumo](#1-Resumo)
@@ -21,7 +21,7 @@
 
 ## 2. Objetivo
 
-O objetivo dessa Sprint é melhorar as documentações existentes como: implementar funcionalidades relacionadas a empresas juntamente com os padrões de projetos que melhor se adequam ao contexto do projeto.
+O objetivo dessa Sprint é melhorar as documentações existentes e implementar funcionalidades relacionadas a empresas juntamente com os padrões de projetos que melhor se adequam ao contexto do projeto.
 
 #### EP03 - Selecionar empresa
 *  F01 - Manter empresa
@@ -39,8 +39,6 @@ O objetivo dessa Sprint é melhorar as documentações existentes como: implemen
 * **Tracker:** Eduardo Brasil
 
 _Observação_: Nessa Sprint 1, em especial, optou-se por trocar o P.O em detrimento de redução do escopo de forma coesa, pois como este trabalho tem uma data limite, houve uma redução do escopo afim de que não haja tanta sobrecarga de trabalho para o membro restante da equipe.
-
-
 
 ### 4. Diagrama de Classe.
 Nesta sprint passada foi elaborado um esboço diagrama de classe, já visando uma modelagem voltada a padrões de projeto para se obter um melhor design do software.
