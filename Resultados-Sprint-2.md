@@ -28,7 +28,7 @@ F03 - Autenticação do usuário
 
 ### 3. Diagrama de Classe.
 Nesta sprint foi evoluído o diagrama de classe, já visando uma modelagem voltada a padrões de projeto para se obter um melhor design do software.
-
+**V1.4**
 ![](https://i.imgur.com/s0vBifT.jpg)
 
 
