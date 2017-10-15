@@ -44,52 +44,26 @@ Projeto apresentado como proposta na disciplina de desenho de Software da Univer
 |:----:|:------:|:---------:|
 |RNF01|Usabilidade|O usuário deve poder acessar o site e intuitivamente ter acesso a gestão do seu negocio sem necessidade de treinamento|
 |RNF02|Usabilidade|O sistema deverá ter uma interface responsiva, com isso, poderá ser acessado em smartphones e tablets entre outros mantendo-se sempre com um design agradável ao utilizador.|
+|RNF03|Confiabilidade|Apenas usuários administradores devem possuir acesso à camada de administração do sistema.|
+|RNF04|Confiabilidade|O sistema não poderá perder dados dos clientes em hipótese alguma.|
+|RNF05|Confiabilidade|O sistema deverá ser acessado pelos navegadores Google Chrome, Mozilla Firefox e Safari.|
+|RNF06|Requisitos de Implementação| O sistema deverá ser desenvolvido utilizando a linguagem ruby, com o Framework Rails.|
+|RNF07|Requisitos de Implementação| as variáveis de entrada terão “nulo”, ou equivalentes, como valor default.|
+|RNF08|Requisitos de Implementação| |O sistema será desenvolvido utilizando o paradigma de programação orientado a objetos.
+|RNF09|Requisitos éticos| O sistema não apresentará aos usuários quaisquer dados de caráter privativo, tais como informações pessoais de outros usuários.|
 
 
-# 2. Usabilidade
-
-
-# 3. Confiabilidade
-
-1- O sistema não poderá perder dados dos clientes em hipótese alguma.
-
-2- O sistema deve suportar os clientes cadastrados, os categorias do catalogo e o produto
-ao mesmo tempo consultando o banco de dados.
-
-# 5. Desempenho
-1- O sistema terá um tempo médio de resposta de 15 segundos.
-
-2- O sistema terá um tempo Máximo de resposta de 1 minuto em sua função mais trabalhosa.
-
-# 6. Suportabilidade
-1- A aplicação deve suportar todas plataformas que possuem um navegador compatível com a tecnologia ruby on rails.
-
-2- O suporte à manutenção se encerrará ao final da implantação do sistema.
-
-# 7. Restrições de Design
-1- O Software será desenvolvido em ruby .
-
-2- O Software contemplará o Ruby on rails.
-
-# 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-Não se aplica
-
-# 9. Componentes Comprados
-Não se aplica
-
-# 10. Interfaces
-
-##### 10.1 Interfaces de Usuário
+##### 2.1 Interfaces de Usuário
 As interfaces com o usuário serão visualizadas a partir de um navegador disponível no dispositivo eletrônico do usuário.
 
-##### 10.2 Interfaces de Software
+##### 2.2 Interfaces de Software
 Deverá ser compatível com um modelo de site de e-commerce, sendo intuitivo, consistente e de fácil aprendizado.
 
-# 11. Requisitos de Licenciamento
+# 3. Requisitos de Licenciamento
 Este programa é um software livre; você pode redistribuí-lo e/ou modificá-lo sob os termos da Licença Pública Geral GNU como publicada pela Fundação do Software Livre (FSF)
 
-# 12. Observações Legais, de Direitos Autorais etc
+# 4. Observações Legais, de Direitos Autorais etc
 Não se aplica
 
-# 13. Padrões Aplicáveis
+# 5. Padrões Aplicáveis
 1- Será aplicado ao projeto, padrões da UML
