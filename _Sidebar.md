@@ -4,6 +4,7 @@
 
 
 * [_Metodologia Aplicada_](https://github.com/EduardoBrasil/Revendedora/wiki/Metodologia-Aplicada)
+* [_Requisitos do Projeto_](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
 
 ## Sprints
 
