@@ -24,6 +24,7 @@ Os requisitos foram divididos entre épicos e features.
 Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 
 **EP =** Épico.
+
 **F =** Feature.
 
 * EP01 - Gerenciar usuário
