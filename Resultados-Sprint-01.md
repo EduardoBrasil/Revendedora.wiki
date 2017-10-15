@@ -2,10 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0| Criação do documento |Eduardo Brasil|
-|23/08/2017|1.1| 3.0 Diagrama de Classe |Eduardo Brasil|
-|23/08/2017|1.2| Finalização do documento |Eduardo Brasil|
-|25/08/2017|1.3| Alterando Technical Stories |André Bedran|
+|15/10/2017|1.0| Criação do documento |Eduardo Brasil|
+|23/10/2017|1.1| preenchimento do documento |Eduardo Brasil|
+
 
 ### 1. Relato da Sprint
 
