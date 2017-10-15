@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |13/10/2017|1.0|Criação do documento|Eduardo Brasil|
+|15/10/2017|1.0|preenchimento dos itens 3 e 4|Eduardo Brasil|
 ***
 ## Sumário
 
