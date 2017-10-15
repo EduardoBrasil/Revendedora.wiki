@@ -89,10 +89,9 @@ Todas as tecnologias utilizadas durante o desenvolvimento e utilização do sist
 #### 6. Requisitos Funcionais do Sistema
 Esta seção tem a função de informar de forma resumida todas as características e funcionalidades do sistema **#Revendedora**.
 
-##### 6.1 Tabela de Requisitos
+##### 6.1 Requisitos do Sistema
 
-Requisito|Descrição|Prioridade|Dependência
----------|---------|----------|---------------------------------------------
+[Requisitos](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto#1-rastreabilidade)
 
 #### 7. Requisitos Não Funcionais do Sistema
 Vide especificadões suplementares.
