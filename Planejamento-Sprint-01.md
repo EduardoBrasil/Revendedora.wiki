@@ -31,7 +31,7 @@ O objetivo dessa Sprint é dar foco na Engenharia de requisitos e melhorar a mod
 
 * **Scrum Master:** Daniel Teles
 * **Product Owner:** Eduardo Brasil
-* **Tracker:** Eduardo Brasil
+* **Tracker:** André Bedram
 
 _Observação_: Nessa Sprint 1, em especial, optou-se por manter todos os papéis referentes a essa sprint a uma pessoa. Foi tomada essa decisão para que fosse realizada a criação da do Product Backlog.
 
@@ -42,3 +42,4 @@ _Observação_: Nessa Sprint 1, em especial, optou-se por manter todos os papéi
 
 ## 5. Pareamento
 
+Não houve pareamento nesta sprint
