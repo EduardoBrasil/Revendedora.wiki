@@ -23,6 +23,7 @@ Esta Sprint teve como objetivo a criação dos requisitos do projeto assim como 
 ### 3. Diagrama de Classe
 Com Base nos esboços realizados nas Sprints passadas foi gerado um diagrama de classe inicial contendo as classes iniciais do projeto.
 
+**V1.3**
 ![](http://i.imgur.com/d0oW9u3.png?)
 
 
