@@ -58,3 +58,7 @@ O grupo decidiu modelar os artefatos citados acima para auxilar na visão da arq
 
 O PO do produto deve se reunir com o grupo sempre que forem levantados novos requisitos para verificarem se existe conformidade ou não conformidade dos requisitos e qual será a posição e as dependências do novo requisito gerado no contexto geral da ferramenta que está em desenvolvimento corrente.  
 
+Após a analise dos requisitos foi definido um tema de investimento, épicos derivados deste tema de investimento e features, que se encontram no seguinte documento:
+
+[Requisitos do Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
+
