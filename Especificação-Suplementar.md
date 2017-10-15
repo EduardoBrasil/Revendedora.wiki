@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/10/2017|1.0|inicio e conclusão do documento|Eduardo Brasil
 
-### 1 Finalidade
+### 1.Finalidade
 
 Este documento visa comunicar os requisitos não funcionais do Revendedora.
 
@@ -59,11 +59,11 @@ As interfaces com o usuário serão visualizadas a partir de um navegador dispon
 ##### 2.2 Interfaces de Software
 Deverá ser compatível com um modelo de site de e-commerce, sendo intuitivo, consistente e de fácil aprendizado.
 
-# 3. Requisitos de Licenciamento
+###  3. Requisitos de Licenciamento
 Este programa é um software livre; você pode redistribuí-lo e/ou modificá-lo sob os termos da Licença Pública Geral GNU como publicada pela Fundação do Software Livre (FSF)
 
-# 4. Observações Legais, de Direitos Autorais etc
+###  4. Observações Legais, de Direitos Autorais etc
 Não se aplica
 
-# 5. Padrões Aplicáveis
+###  5. Padrões Aplicáveis
 1- Será aplicado ao projeto, padrões da UML
