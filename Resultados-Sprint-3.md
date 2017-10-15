@@ -35,6 +35,13 @@ Não houve velocity nesta Sprint
 |      Deninição do tema          |    Falha de comunicação        |       Melhor comunicação                        
 
 
+#### **GOF'S**
+
+| Problema | Padrão | Solução Proposta |
+|:----:|:------:|:---------:|
+|Criação de várias Empresas de revenda|Factory Method|Utilização do Factory Method para a criação das empresas concretas|
+|adição de catalogo com diversas categorias| Composite | Montagem de um CompositeCatalog para iterar sobre essas lista de categorias de produtos
+
 
 ### 7. Decisões e Comentários
 
