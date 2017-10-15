@@ -69,7 +69,7 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 |EP04 - Administrar Carrinho|F02|Manter registros de produtos|mantem informações sobre as vendas dos produtos assim como visualiza diversos relatórios|
 
 
-**A partir destes requisitos foi montado um quadro de rastreabilidade dos requisitos**
+##### A partir destes requisitos foi montado um quadro de rastreabilidade dos requisitos
 
 
-![Tabela de rastreabilidade](https://i.imgur.com/Y558YgF.png)
+![Tabela de rastreabilidade](https://i.imgur.com/amLYuiX.png)
