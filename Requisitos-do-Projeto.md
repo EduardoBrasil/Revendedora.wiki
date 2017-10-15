@@ -17,15 +17,15 @@
 
 # 1. Rastreabilidade
 
-Os requisitos foram divididos entre épicos e features.
-
-## 2. Épicos
-
-Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
+Os requisitos deste projeto foram divididos entre épicos e features e posteriormente serão subdivididos em historias que serão escritas neste documento ao longo do projeto.
 
 **EP =** Épico.
 
 **F =** Feature.
+
+## 2. Épicos
+
+Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 
 * EP01 - Gerenciar usuário
 * EP02 - Administrar produto
