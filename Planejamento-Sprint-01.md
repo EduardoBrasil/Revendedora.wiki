@@ -25,7 +25,7 @@
 
 ## 2. Objetivo
 
-O objetivo dessa Sprint é melhorar as documentações existentes como: documento de visão e implementar funcionalidades relacionadas aos clientes e consultoras.
+O objetivo dessa Sprint é dar foco na Engenharia de requisitos e melhorar a modelagem inicial e realizar treinamento de Ruby on Rails.
 
 ## 3. Papéis
 
@@ -36,14 +36,6 @@ O objetivo dessa Sprint é melhorar as documentações existentes como: document
 _Observação_: Nessa Sprint 1, em especial, optou-se por manter todos os papéis referentes a essa sprint a uma pessoa. Foi tomada essa decisão para que fosse realizada a criação da do Product Backlog.
 
 ## 4. Sprint Backlog
-
-#### **Histórias de Usuário**
-
-* [__[US01]__ Cadastrar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/3)
-* [__[US02]__ Visualizar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
-* [__[US03]__ Editar Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
-* [__[US03]__ Excluir Consultora](https://github.com/EduardoBrasil/Revendedora/issues/4)
-
 
 #### **Histórias Técnicas**
 * [__[TS04]__ Evolução diagrama de Classe](https://github.com/EduardoBrasil/Revendedora/issues/2)
