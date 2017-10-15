@@ -8,8 +8,24 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 04/09/2017|1.0|preenchimento dos itens 1..6|Eduardo Brasil
+14/10/2017|1.0|preenchimento do item 6|Eduardo Brasil
+15/10/2017|1.0|Sumário|Eduardo Brasil
 
+## Sumário
 
+1. [Introdução](#1-Introdução)
+
+2. [Posicionamento](#2-posicionamento)
+
+3. [Descrições dos Envolvidos e Usuários](#3-Descrições-dos-Envolvidos-e-Usuários)
+
+4. [Ambiente do usuário](#4-ambiente-do-usuário)
+
+5. [Visão Geral do Sistema](#5-Visão-Geral-do-Sistema)
+
+6. [Requisitos Funcionais do Sistema](#6-Requisitos-Funcionais-do-Sistema)
+
+7. [Requisitos não funcionais do sistema](#7-Requisitos-não-Funcionais-do-Sistema)
 #### 1. Introdução
 Este documento tem como intenção, analisar e definir os recursos necessários para realizar com sucesso o desenvolvimento do software **#Revendedora**. Para isso, será necessária a elaboração de alguns artefatos, historias de usuário, diagrama de classe planejamentos das sprints que serão apresentados ao longo deste documento e  que são necessários para satisfazer de forma completa os usuários na utilização deste software.
 
@@ -91,7 +107,53 @@ Esta seção tem a função de informar de forma resumida todas as característi
 
 ##### 6.1 Requisitos do Sistema
 
-[Requisitos](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto#1-rastreabilidade)
+##### 6.1.1 Épicos.
+
+* EP01 - Gerenciar usuário
+* EP02 - Administrar produto
+* EP03 - Selecionar empresa
+* EP04 - Administrar Carrinho
+
+|id|Ação|Descrição|Escopo|Critério de sucesso|
+|:----:|:------:|:---------:|:---------:|:---------:|
+|EP01|Gerenciar usuário|Para utilizador do sistema que deseja se cadastrar, visualizar editar e excluir suas informações |Criar,remover,atualizar e visualização dos dados na tela| Cadastro de todos os usuários com sucesso.|
+|EP02|Administrar produto|Para utilizador do sistema que deseja cadastrar, visualizar editar e excluir novos produtos com os atributos necessários |Criar,remover,atualizar e visualizar dos dados na tela | Cadastro de todos os produtos com sucesso.|
+|EP03|Administrar Empresa|Para utilizador do sistema visualize as empresas afim de que se possa interagir com os seus catálogos | visualizar dos dados na tela contendo o nome das empresas | Empresa seja selecionada com sucesso.|
+|EP04|Administrar Carrinho|Para utilizador do sistema que deseja cadastrar, visualizar editar e excluir produtos de que foram adquiridos pelo cliente |carrinho de compras apresentando e visualizando os dados na tela contendo os itens associados a um cliente |Carrinho de compras atualizado com sucesso.|
+
+##### 6.1.2. Features
+
+#### EP01 Gerenciar usuário
+* F01 - Manter usuário
+* F02 - Manter administrador
+* F03 - Autenticação do usuário
+
+#### EP02 - Administrar produto
+* EP02 F01 - Manter produto
+* EP02 F02  - Manter catalogo
+
+#### EP03 - Selecionar empresa
+* EP03 F01 - Manter empresa
+* EP03 F02 - Manter catalogo
+
+#### EP04 - Administrar Carrinho
+
+* EP04 F02 - Carrinho de compras
+* EP04 F03 - Manter registros de produtos
+
+
+| Épico Associado | Id | Feature | Utilização |
+|:----:|:------:|:---------:|:-----:|
+|EP01 Gerenciar usuário|F01|Manter Usuário|Criação, edição, exclusão e visualização de dados do usuario.|
+|EP01 Gerenciar usuário|F02|Manter Administrador|Criação, edição, exclusão e visualização de dados de usuario do sistema.|
+|EP01 Gerenciar usuário|F03|Autenticação do usuário|login, logoff.|
+|EP02 Administrar produto|F01|Manter produto|Criação, edição, exclusão, visualização e pesquisa de produtos|
+|EP02 Administrar produto|F02|Manter catalogo|Criação, edição, exclusão e visualização de dados do catalogo.|
+|EP03 - Selecionar empresa|F01|Manter empresa|Criação, edição, exclusão, visualização e pesquisa de dados do usuario.|
+|EP03 - Selecionar empresa|F02|Manter catalogo|visualização e seleção de dados da empresa.|
+|EP04 - Administrar Carrinho|F01|Carrinho de compras| adição, exclusão e visualização de produtos no carrinho de compras do cliente.|
+|EP04 - Administrar Carrinho|F02|Manter registros de produtos|mantem informações sobre as vendas dos produtos assim como visualiza diversos relatórios|
+
 
 #### 7. Requisitos Não Funcionais do Sistema
 Vide especificadões suplementares.
