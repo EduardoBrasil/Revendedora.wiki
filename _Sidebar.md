@@ -4,7 +4,11 @@
 
 
 * [_Metodologia Aplicada_](https://github.com/EduardoBrasil/Revendedora/wiki/Metodologia-Aplicada)
+* [_Documento de Visão_](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Vis%C3%A3o)
 * [_Requisitos do Projeto_](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
+* [_Documento de Arquitetura_](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-arquitetura)
+
+
 
 ## Sprints
 
