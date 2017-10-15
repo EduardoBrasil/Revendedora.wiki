@@ -3,12 +3,22 @@
 |:----:|:------:|:---------:|:-----:|
 |13/10/2017|1.0|Criação do documento|Eduardo Brasil|
 ***
+## Sumário
+
+1. [Rastreabilidade](#1-rastreabilidade)
+
+2. [Épicos](#2-Épicos)
+
+3. [Requisitos](#3-Features)
+
+4. [Matriz de rastreabilidade](#4-matriz-de-rastreabilidade)
+
 
 # 1. Rastreabilidade
 
 Os requisitos foram divididos entre épicos e features.
 
-## Épicos
+## 2. Épicos
 
 Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 
@@ -26,7 +36,7 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 
 
 
-## Features
+## 3. Features
 
 #### EP01 Gerenciar usuário
 * F01 - Manter usuário
@@ -68,8 +78,10 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 |EP04 - Administrar Carrinho|F01|Carrinho de compras| adição, exclusão e visualização de produtos no carrinho de compras do cliente.|
 |EP04 - Administrar Carrinho|F02|Manter registros de produtos|mantem informações sobre as vendas dos produtos assim como visualiza diversos relatórios|
 
+## 4.Matriz de rastreabilidade 
 
-##### A partir destes requisitos foi montado um quadro de rastreabilidade dos requisitos
+Segundo o Guia PMBOK®, a matriz de rastreabilidade dos requisitos associa os requisitos às suas origens e os rastreia durante todo o ciclo de vida do projeto.
 
-
+_Nesta tabela não consta as histórias de usuário pois as mesmas serão escritas ao longo do desenvolvimento e posteriormente inseridas na matriz de rastreabilidade_
+ 
 ![Tabela de rastreabilidade](https://i.imgur.com/amLYuiX.png)
