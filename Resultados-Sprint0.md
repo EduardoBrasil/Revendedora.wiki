@@ -12,7 +12,7 @@ Na Sprint 0 que era de caráter mais técnico, foi realizada a criação dos doc
 
 * [Documento de visão](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Vis%C3%A3o)
 
-* [Requisitos do projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
+* [Documento de engenharia de requisitos](https://github.com/EduardoBrasil/Revendedora/wiki/Engenharia-de-Requisitos)
 
 * [Diagrama de classe](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint0#3-diagrama-de-classe) 
 
