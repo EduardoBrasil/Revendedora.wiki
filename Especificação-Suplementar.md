@@ -8,15 +8,18 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/10/2017|1.0|inicio e conclusão do documento|Eduardo Brasil
 
+### 1 Finalidade
 
-# 1.Introdução
+Este documento visa comunicar os requisitos não funcionais do Revendedora.
 
-##### 1.1 Finalidade
+##### 1.1 Requisitos não Funcionais
+![NFR](https://i.imgur.com/YsKye5w.jpg)
 
-Este documento visa comunicar os requisitos não funcionais do Revendedora.         
+         
 
 ##### 1.2 Escopo   
-É composto somente pelos requisitos não funcionais do Gestão Escolar. 
+É composto somente pelos requisitos não funcionais do Revendedora.
+ 
 ##### 1.3 Definições, Acrônimos e Abreviações
 Ruby - Linguagem de programação
 
@@ -30,14 +33,21 @@ Browser/Navegador - Ferramenta utilizada para navegação na internet
 
 login - registro no sistema
 
+P.O - Product Owner
+
 ##### 1.4  Referências
 Projeto apresentado como proposta na disciplina de desenho de Software da Universidade de Brasília. 
 
-##### 1.5  Visão Geral
-Esta subseção deve descrever o que o restante da Especificação Suplementar contém e deve explicar como o documento está organizado.
+### 2.0 Requisitos 
+
+| Requisito | Tipo | Descrição |
+|:----:|:------:|:---------:|
+|RNF01|Usabilidade|O usuário deve poder acessar o site e intuitivamente ter acesso a gestão do seu negocio sem necessidade de treinamento|
+|RNF02|Usabilidade|O sistema deverá ter uma interface responsiva, com isso, poderá ser acessado em smartphones e tablets entre outros mantendo-se sempre com um design agradável ao utilizador.|
+
 
 # 2. Usabilidade
-O usuário deve poder acessar o site e intuitivamente ter acesso a gestão do seu negocio 
+
 
 # 3. Confiabilidade
 
