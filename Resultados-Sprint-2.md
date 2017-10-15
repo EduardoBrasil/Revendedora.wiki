@@ -2,12 +2,18 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|19/08/2017|1.0| Criação do documento |Eduardo Brasil|
-|23/08/2017|1.1| 3.0 Diagrama de Classe |Eduardo Brasil|
-|23/08/2017|1.2| Finalização do documento |Eduardo Brasil|
-|25/08/2017|1.3| Alterando Technical Stories |André Bedran|
+|15/10/2017|1.0|Criação do documento|Eduardo Brasil|
+|15/10/2017|1.0|Registro das informações no documento|Eduardo Brasil|
+
 ### 1. Relato da Sprint
-Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia. 
+Nesta sprint foi realizada e registrada a atualização dos requisitos do projeto bem como a especificação suplementar também foi evoluído o esboço da modelagem do sistema com o intuito de se aplicar alguns padrões de projeto. bem como tambem foram implementadas as features:
+
+F01 - Manter usuário
+
+F02 - Manter administrador
+
+F03 - Autenticação do usuário
+
 ### 2. Resumo da Sprint
 
 | Histórias | Descrição |  Status |
@@ -20,12 +26,18 @@ Esse documento tem como objetivo trazer os resultados da sprint 0, podendo servi
 ### Histórias Não Concluídas
 
 
-### 3. Diagrama de Classe
-![](http://i.imgur.com/d0oW9u3.png?)
+### 3. Diagrama de Classe.
+Nesta sprint foi evoluído o diagrama de classe, já visando uma modelagem voltada a padrões de projeto para se obter um melhor design do software.
+
+![](https://i.imgur.com/s0vBifT.jpg)
 
 
-### 4. Velocity
-Não houve velocity nesta Sprint
+### 4. Artefatos criados  
+
+* [Requisitos do Projeto](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto
+
+* [Especificação Suplementar](https://github.com/EduardoBrasil/Revendedora/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+
 
 
 ### 5. Retrospectiva da Sprint
