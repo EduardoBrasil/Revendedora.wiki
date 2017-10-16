@@ -12,7 +12,7 @@
 
 ***
 * [_Padrões de Projeto Utilizados_](https://github.com/EduardoBrasil/Revendedora/wiki/Padr%C3%B5es-de-Projeto-GOF)
-* [_Modelagem do Sistema_](https://github.com/EduardoBrasil/Revendedora/wiki/Padr%C3%B5es-de-Projeto-GOF)
+* [_Modelagem do Sistema_](https://github.com/EduardoBrasil/Revendedora/wiki/Modelagem-do-Sistema)
 
 
 
@@ -43,8 +43,8 @@
 
 * **_Sprint_ 4**
 
-* [Planejamento]()
-* [Resultados]()
+* [Planejamento](https://github.com/EduardoBrasil/Revendedora/wiki/Planejamento-Sprint-04)
+* [Resultados](https://github.com/EduardoBrasil/Revendedora/wiki/Resultados-Sprint-4)
 
 
 
