@@ -39,7 +39,7 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 |EP02|Administrar produto|Para utilizador do sistema que deseja cadastrar, visualizar editar e excluir novos produtos com os atributos necessários |Criar,remover,atualizar e visualizar dos dados na tela | Cadastro de todos os produtos com sucesso.|
 |EP03|Administrar Empresa|Para utilizador do sistema visualize as empresas afim de que se possa interagir com os seus catálogos | visualizar dos dados na tela contendo o nome das empresas | Empresa seja selecionada com sucesso.|
 |EP04|Administrar Carrinho|Para utilizador do sistema que deseja cadastrar, visualizar editar e excluir produtos de que foram adquiridos pelo cliente |carrinho de compras apresentando e visualizando os dados na tela contendo os itens associados a um cliente |Carrinho de compras atualizado com sucesso.|
-|EP5|Gerar relatório|Para utilizador do sistema que deseja gerar um relatório com as informações dos clientes | exportar relatórios em formatos distintos|Relatório gerado e exportado com sucesso|
+|EP05|Gerar relatório|Para utilizador do sistema que deseja gerar um relatório com as informações dos clientes | exportar relatórios em formatos distintos|Relatório gerado e exportado com sucesso|
 
 
 ## 3. Features
