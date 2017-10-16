@@ -41,9 +41,7 @@ O objetivo desta Sprint é a evolução da modelagem existente juntamente com o 
 |EP01 Gerenciar usuário|F02|Manter Administrador|Criação, edição, exclusão e visualização de dados de usuario do sistema.|
 |EP01 Gerenciar usuário|F03|Autenticação do usuário|login, logoff.|
 
-## 4. Sprint Backlog
-
-
+|RNF03|Confiabilidade|Apenas usuários administradores devem possuir acesso à camada de administração do sistema.|
 
 #### **Histórias de Usuário**
 
