@@ -13,7 +13,9 @@ Entretanto não foi possível implementar com sucesso a feature,  F01 - Manter e
 
 ### Histórias Não Concluídas
 
-* F01 - Manter empresa pois a modelagem do padrão 
+* F01 - Manter empresa.
+
+ pois a modelagem do padrão se encontrava de forma incorreta 
 
 ### 3. Diagrama de Classe
 Diagrama de Classe modelado com os padrões factory method e composite.
