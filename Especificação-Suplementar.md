@@ -49,7 +49,7 @@ Projeto apresentado como proposta na disciplina de desenho de Software da Univer
 |RNF05|Confiabilidade|O sistema deverá ser acessado pelos navegadores Google Chrome, Mozilla Firefox e Safari.|
 |RNF06|Requisitos de Implementação| O sistema deverá ser desenvolvido utilizando a linguagem ruby, com o Framework Rails.|
 |RNF07|Requisitos de Implementação| as variáveis de entrada terão “nulo”, ou equivalentes, como valor default.|
-|RNF08|Requisitos de Implementação| |O sistema será desenvolvido utilizando o paradigma de programação orientado a objetos.
+|RNF08|Requisitos de Implementação| O sistema será desenvolvido utilizando o paradigma de programação orientado a objetos.|
 |RNF09|Requisitos éticos| O sistema não apresentará aos usuários quaisquer dados de caráter privativo, tais como informações pessoais de outros usuários.|
 
 
