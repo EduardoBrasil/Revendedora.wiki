@@ -31,6 +31,7 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 * EP02 - Administrar produto
 * EP03 - Selecionar empresa
 * EP04 - Administrar Carrinho
+* EP05 - Gerar Relatorio
 
 |id|Ação|Descrição|Escopo|Critério de sucesso|
 |:----:|:------:|:---------:|:---------:|:---------:|
@@ -38,7 +39,7 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 |EP02|Administrar produto|Para utilizador do sistema que deseja cadastrar, visualizar editar e excluir novos produtos com os atributos necessários |Criar,remover,atualizar e visualizar dos dados na tela | Cadastro de todos os produtos com sucesso.|
 |EP03|Administrar Empresa|Para utilizador do sistema visualize as empresas afim de que se possa interagir com os seus catálogos | visualizar dos dados na tela contendo o nome das empresas | Empresa seja selecionada com sucesso.|
 |EP04|Administrar Carrinho|Para utilizador do sistema que deseja cadastrar, visualizar editar e excluir produtos de que foram adquiridos pelo cliente |carrinho de compras apresentando e visualizando os dados na tela contendo os itens associados a um cliente |Carrinho de compras atualizado com sucesso.|
-
+|EP5|Gerar relatório|Para utilizador do sistema que deseja gerar um relatório com as informações dos clientes | exportar relatórios em formatos distintos|Relatório gerado e exportado com sucesso|
 
 
 ## 3. Features
@@ -82,6 +83,15 @@ Abaixo segue uma lista com os épicos encontrados inicialmente no projeto
 |:----:|:------:|:---------:|:-----:|
 |EP04 - Administrar Carrinho|F01|Carrinho de compras| adição, exclusão e visualização de produtos no carrinho de compras do cliente.|
 |EP04 - Administrar Carrinho|F02|Manter registros de produtos|mantem informações sobre as vendas dos produtos assim como visualiza diversos relatórios|
+
+#### EP05 - Gerar relatório
+
+*  F01 - Gerar relatório usuário 
+
+| Épico Associado | Id | Feature | Utilização |
+|:----:|:------:|:---------:|:-----:|
+|EP05 - Gerar relatório|F01|Gerar relatório de usuário| Relatório apresentando apresentado em formato PDF e ODT e Doc.|
+
 
 ## 4. Matriz de rastreabilidade 
 
