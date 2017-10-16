@@ -6,13 +6,13 @@
 * [_Metodologia Aplicada_](https://github.com/EduardoBrasil/Revendedora/wiki/Metodologia-Aplicada)
 * [_Documento de Visão_](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Vis%C3%A3o)
 * [_Engenharia de Requisitos_](https://github.com/EduardoBrasil/Revendedora/wiki/Engenharia-de-Requisitos)
-* [_Requisitos do Projeto_](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
-* [_Especificação Suplementar_](https://github.com/EduardoBrasil/Revendedora/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [_Documento de Arquitetura_](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-arquitetura)
 
 ***
-* [_Padrões de Projeto Utilizados_](https://github.com/EduardoBrasil/Revendedora/wiki/Padr%C3%B5es-de-Projeto-GOF)
+* [_Requisitos do Projeto_](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto)
+* [_Especificação Suplementar_](https://github.com/EduardoBrasil/Revendedora/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [_Modelagem do Sistema_](https://github.com/EduardoBrasil/Revendedora/wiki/Modelagem-do-Sistema)
+* [_Padrões de Projeto Utilizados_](https://github.com/EduardoBrasil/Revendedora/wiki/Padr%C3%B5es-de-Projeto-GOF)
 
 
 
