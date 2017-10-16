@@ -1,7 +1,6 @@
 * [Início](https://github.com/EduardoBrasil/Revendedora/wiki)
 ***
-## Release 1
-
+#### Gerenciamento de Projeto
 
 * [_Metodologia Aplicada_](https://github.com/EduardoBrasil/Revendedora/wiki/Metodologia-Aplicada)
 * [_Documento de Visão_](https://github.com/EduardoBrasil/Revendedora/wiki/Documento-de-Vis%C3%A3o)
