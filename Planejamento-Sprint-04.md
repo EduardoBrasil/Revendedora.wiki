@@ -15,7 +15,7 @@
 ***
 ## 1. Resumo
 
-* **Data do Início da Sprint:** 22/09/2017
+* **Data do Início da Sprint:** 04/10/2017
 * **Data do Fim da Sprint:** 17/10/2017
 
 
