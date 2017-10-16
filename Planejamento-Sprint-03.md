@@ -38,7 +38,7 @@ O objetivo dessa Sprint é melhorar as documentações existentes e implementar 
 * **Product Owner:** Milene Serrano
 * **Tracker:** Eduardo Brasil
 
-_Observação_: Nessa Sprint 1, em especial, optou-se por trocar o P.O em detrimento de redução do escopo de forma coesa, pois como este trabalho tem uma data limite, houve uma redução do escopo afim de que não haja tanta sobrecarga de trabalho para o membro restante da equipe.
+_Observação_: Nessa Sprint em especial, optou-se por trocar o P.O em detrimento de redução do escopo de forma coesa, pois como este trabalho tem uma data limite, houve uma redução do escopo afim de que não haja tanta sobrecarga de trabalho para o membro restante da equipe.
 
 ### 4. Diagrama de Classe.
 Nesta sprint passada foi elaborado um esboço diagrama de classe, já visando uma modelagem voltada a padrões de projeto para se obter um melhor design do software.
