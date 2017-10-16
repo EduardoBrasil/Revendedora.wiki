@@ -40,6 +40,8 @@ Projeto apresentado como proposta na disciplina de desenho de Software da Univer
 
 ### 2.0 Requisitos 
 
+![Imgur](https://i.imgur.com/FR4dFcM.png)
+
 | Requisito | Tipo | Descrição |
 |:----:|:------:|:---------:|
 |RNF01|Usabilidade|O usuário deve poder acessar o site e intuitivamente ter acesso a gestão do seu negocio sem necessidade de treinamento|
