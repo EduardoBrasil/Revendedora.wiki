@@ -43,7 +43,7 @@ Projeto apresentado como proposta na disciplina de desenho de Software da Univer
 
 ![Imgur](https://i.imgur.com/FR4dFcM.png)
 
-*Imagem retirada de[IMG](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR)
+_Imagem retirada de_ [IMG](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR#vers%C3%A3o-2)
 
 | Requisito | Tipo | Descrição |
 |:----:|:------:|:---------:|
