@@ -40,7 +40,10 @@ Projeto apresentado como proposta na disciplina de desenho de Software da Univer
 
 ### 2.0 Requisitos 
 
+
 ![Imgur](https://i.imgur.com/FR4dFcM.png)
+
+*Imagem retirada de[IMG](https://github.com/naiieandrade/2017.2-Desenho/wiki/NFR)
 
 | Requisito | Tipo | Descrição |
 |:----:|:------:|:---------:|
