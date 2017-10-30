@@ -10,19 +10,24 @@ Foi observado duas partes fundamentais da aplicação. A primeira parte da cria�
 
 ### Padrões Gof Aplicados na construção do framework.
 
-Problema|Solução
+Intuito|Padrão
 -----|------|
-|Template
-|Composite
-|Strategy
+Definir um ordem para a criação dos objetos no framework|Template
+Implementar um CompositeCatalog para iterar sobre listas de categorias de produtos|Composite
+Criar tipos de empresas distintas|Strategy
 
 
 
 ## Hot Spot
 
-
+Intuito|Padrão
+-----|------|
+Implementar um CompositeCatalog para iterar sobre listas de categorias de produtos|Composite
+Criar tipos de empresas distintas|Strategy
 
 ## Frozen Spot
+
+Definir um ordem para a criação dos objetos no framework|Template
 
 
 
