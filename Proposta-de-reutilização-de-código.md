@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|29/10/2017|1.0|Criação e finalização do documento|Eduardo Brasil|
+
 # Introdução
 
 Este Framework tem como intuito facilitar a criação de softwares de gestão de estoque de empresas de cosméticos ou moda, como a utilização de criação de empresas concretas com catálogos, tipos de categorias e produtos.
