@@ -10,13 +10,24 @@
 
 ### Linguagem
 
-foi utilizada a Linguagem Java para a implementação deste framework
+Java + Hibernate
 
-### Pacotes 
+## Pacotes 
+
+
+### Padrões
+
+Intuito|Padrão
+-----|------|
+Definir um ordem para a criação dos objetos no framework|Template
+Implementar um CompositeCatalog para iterar sobre listas de categorias de produtos|Composite
+Criar tipos de empresas distintas|Strategy
+
 
 ### Classes Participantes
 
 
 ## Como Utilizar 
+
 
 ## Empacotamento
