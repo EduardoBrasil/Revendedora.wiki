@@ -1,6 +1,8 @@
 # Introdução
 
-Foi observado duas partes fundamentais da aplicação. A primeira parte da criação de empresas onde é especificado o tipo de empresa a ser implementado. a segunda parte da aplicação é criação do catalogo bem como suas categorias e produtos.
+Foi observado duas partes fundamentais da aplicação. 
+
+A primeira parte da criação de empresas onde é especificado o tipo de empresa a ser implementado. a segunda parte da aplicação é criação do catalogo bem como suas categorias e produtos.
 
 ## Classificação do Framework
 
@@ -27,8 +29,9 @@ Criar tipos de empresas distintas|Strategy
 
 ## Frozen Spot
 
+Intuito|Padrão
+-----|------|
 Definir um ordem para a criação dos objetos no framework|Template
-
 
 
 ### Features Implementadas: 
