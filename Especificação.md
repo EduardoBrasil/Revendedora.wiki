@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|29/10/2017|1.0|Criação e finalização do documento|Eduardo Brasil|
+
 # Introdução
 
 Foi observado duas partes fundamentais da aplicação. 
