@@ -20,6 +20,7 @@ Framework
 
 * [_Proposta_](https://github.com/EduardoBrasil/Revendedora/wiki/Proposta-de-reutiliza%C3%A7%C3%A3o-de-c%C3%B3digo)
 * [_Especificação_](https://github.com/EduardoBrasil/Revendedora/wiki/Especifica%C3%A7%C3%A3o)
+* [_Manual de utilização_](https://github.com/EduardoBrasil/Revendedora/wiki/Manual-de-Utiliza%C3%A7%C3%A3o)
 
 
 ***
