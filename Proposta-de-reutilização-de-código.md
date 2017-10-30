@@ -16,6 +16,7 @@ Este framework se caracteriza do tipo _gray-box_ pois possibilita estender funci
 também se constituí como um framework de domínio, pois pertence a um domínio particular, no nosso caso a gestão de estoque.
 
 Retirado de: [_link_](http://www.dsc.ufcg.edu.br/~jacques/cursos/map/html/frame/tipos.htm)
+
 ![Imgur](https://i.imgur.com/kU6zvDq.png?1)
 
 * _Framework de aplicação empresarial_  
