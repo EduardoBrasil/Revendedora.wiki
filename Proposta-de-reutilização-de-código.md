@@ -5,6 +5,7 @@ Este Framework tem como intuito facilitar a criação de softwares de gestão de
 
 Algumas especificações para a criação deste framework foram retirados do documento de [_requisitos_](https://github.com/EduardoBrasil/Revendedora/wiki/Requisitos-do-Projeto) juntamente com observações e conhecimento acerca do contexto de moda levou a encontrar similaridades a cerca da gestão de estoque. 
 
+_V1_
 ![Imgur](https://i.imgur.com/kqTQYmv.png?1)
 
 
