@@ -11,13 +11,7 @@
 
 | Nome  | E-mail | Git |
 | ------------- | ------------- | ------------- |
-| André Bedran | [bedran.fleck@gmail.com](mailto:@gmail.com) |[@affbedran](https://github.com/affbedran) |
-| Augusto Vilarins | [@gmail.com](mailto:@gmail.com) |[@git](https://github.com/) |
-| Daniel Teles| [danieelteles@gmail.com](mailto:@gmail.com)  | [@danielteles](https://github.com/) |
 | Eduardo Brasil | [brasil.eduardo1@gmail.com](mailto:brasil.eduardo1@gmail.com)  | [@EduardoBrasil](https://github.com/EduardoBrasil) | 
-| Guilherme da Luz | [guilherme.daluz@outlook.com](mailto:guilherme.daluz@outlook.com) | [@daluzguilherme](https://github.com/daluzguilherme)
-| Ygor Galeno | [@gmail.com](mailto:@gmail.com) | [@git](https://github.com/)|
-
 ## Colaboradores
 
 <p align="justify">Farão parte como consultores do projeto um monitor, que terá como papel revisar a documentação e orientar a equipe a cumprir as tarefas com sucesso, e uma professora que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</p>
@@ -39,9 +33,4 @@
 
 Pessoa|Papel
 ------------ | -------------|
-André Bedran|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Augusto Vilarins|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Daniel Telles|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
 Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Guilherme da Luz |Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
-Ygor Galeno|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
