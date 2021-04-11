@@ -11,45 +11,20 @@
 | Scum Master | Product Owner | Tracker | Developer |
 |-----------------------------------|--------------------------------------|--------------------------------|-----------------------------------|
 | Assegurar Práticas do Scrum | Gerenciar Backlog | Garantir a qualidade de código | Desenvolver Histórias de Usuários |
-| Controlar o tempo das reuniões | Validar Histórias de Usuário | Coleta de Métricas da Sprint | Buscar o auto-gerenciamento |
-| Assegurar rotação do conhecimento | Auxiliar no planejamento das sprints | Gerenciar branches | Disseminar conhecimento |
-| Garantir a colaboração da equipe |  | Fazer merges de branches ao final da sprint |  |
+ Validar Histórias de Usuário | Coleta de Métricas da Sprint | Buscar o auto-gerenciamento |
+| Auxiliar no planejamento das sprints | Gerenciar branches | Disseminar conhecimento |
+|  | Fazer merges de branches ao final da sprint |  |
 | Tirar obstáculos para o projeto |  | Retrospectiva da Sprint  |  |
-### Reuniões Diárias
 
-#### Daily Meeting
-
-<p align="justify">Nesse primeiro momento, foi seguida a metodologia de reuniões virtuais afim de se manter um alinhamento do time.
-
-### Reunião Semanal
-
-<p align="justify">Ao final de cada Sprint a equipe se reunia para fazer a Sprint Review, Retrospectiva e o Planejamento da próxima sprint. Na Sprint Review será analisado o que foi alcançado no Sprint. Na Retrospectiva, a equipe conversava acerca dos pontos positivos, negativos e propostas de melhoria que deveriam ocorrer para melhor andamento do projeto. No planejamento, é escrita a descrição de cada história pela equipe, os critérios de aceitação pelo PO e logo em seguida eram divididas entre o time de desenvolvimento.
 
 ### Artefatos
 
 <p align="justify">Dois artefatos foram produzidos e gerenciados pelo Product Owner: o Product Backlog, que contém todas as histórias derivadas, e o Backlog da Sprint, com as histórias planejadas para a Sprint atual.
 
-### Pontuação das Histórias
-
-<p align="justify">Para a pontuação das histórias foi realizada a técnica do Planning Poker, realizada pela ferramenta Scrum Time.
-
-[![Captura de tela de 2017-06-24 16-08-05.png](https://s2.postimg.org/kkllmqc21/Captura_de_tela_de_2017-06-24_16-08-05.png)](https://postimg.org/image/rb22w5z7p/)
-
-A pontuação foi pensada em cada ponto como uma duração de 2 horas, o que explica a nossa pontuação decimal de algumas histórias. Usamos a sequência default do programa (0, 1/2, 1, 2, 3, 5, 8, 13, 20 ... 200), pois ela se adequou bem a pontuação horária da equipe.
-
-[![Captura de tela de 2017-06-24 16-08-28.png](https://s1.postimg.org/xvsh4qbmn/Captura_de_tela_de_2017-06-24_16-08-28.png)](https://postimg.org/image/xj12yjtcr/)
-
 
 ### Duração das Sprints
 
-<p align="justify">Conforme solicitado na disciplina, foram executadas Sprints com duração de uma semana cada.
-
-## Extreme programing (XP)
-
-### Programação em Pares
-
-<p align="justify">Uma das práticas utilizadas no projeto foi o pareamento.
-
+<p align="justify">As Sprints serão executadas com duração de duas semana cada.
 
 ## Ferramenta de Acompanhamento da Sprint
 
@@ -61,7 +36,7 @@ A pontuação foi pensada em cada ponto como uma duração de 2 horas, o que exp
 
 ## Kanban
 
-<p align="justify">Foi utilizado o Kanban para a equipe ter uma melhor visibilidade do projeto de forma que todos os integrantes do projeto possam visualizá-lo e modificá-lo de forma rápida e fácil, além de que qualquer pessoa interessada no projeto também possa visualizá-lo facilmente. Para facilitar esta visualização, foi usada a ferramenta ZenHub conectada ao Git. Na aba de Boards é possível ver o que a equipe tinha para fazer "To Do", o que estava sendo feito "Doing", o que estava pronto "Done" e o que havia sido aceito pelo PO, e portanto estava com issue fechada "Closed" além das abas "Testing", que está associada a histórias sendo testadas e "ERROR", que são para histórias com problemas.
+<p align="justify">Foi utilizado o Kanban para se ter uma melhor visibilidade do projeto de forma que todos possam visualizá-lo  de forma rápida e fácil, para facilitar esta visualização, foi usada a ferramenta ZenHub conectada ao Git. Na aba de Boards é possível ver o que as tarefas do borad para fazer "To Do", o que estava sendo feito "Doing", o que estava pronto "Done" e o que havia sido aceito pelo PO, e portanto estava com issue fechada "Closed" além das abas "Testing", que está associada a histórias sendo testadas e "ERROR", que são para histórias com problemas.
 
 ![Imgur](http://i.imgur.com/tSyRbUf.png)
 
