@@ -2,7 +2,7 @@
 
 
 
-<p align="justify">Revendedora é uma aplicação web desenvolvida por estudantes do curso de Engenharia de Software da Universidade de Brasilia - UnB, que possiu como objetivo auxiliar no controle de vendas de pessoas que trabalham com revenda de cosméticos afim de se obter um melhor gerenciamento, tanto de estoque como de seus clientes.
+<p align="justify">Revendedora é uma aplicação web desenvolvida em Java utilizando o ecossistema Spring, tem como objetivo auxiliar no controle de vendas de pessoas que trabalham com revenda de cosméticos afim de se obter um melhor gerenciamento, tanto de estoque como de seus clientes.
 
 # Equipe
 
@@ -21,4 +21,4 @@
 
 Pessoa|Papel
 ------------ | -------------|
-Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_
+Eduardo Brasil|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e _Tester_ 
